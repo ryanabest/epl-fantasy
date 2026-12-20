@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-20T16:04:05+00:00",
+    "generated_at": "2026-12-20T19:56:01+00:00",
     "schedules": [
         {
             "sport_event": {
@@ -20284,8 +20284,25 @@
                 }
             },
             "sport_event_status": {
-                "status": "not_started",
-                "match_status": "not_started"
+                "status": "closed",
+                "match_status": "ended",
+                "home_score": 3,
+                "away_score": 2,
+                "winner_id": "sr:competitor:42",
+                "period_scores": [
+                    {
+                        "home_score": 2,
+                        "away_score": 1,
+                        "type": "regular_period",
+                        "number": 1
+                    },
+                    {
+                        "home_score": 1,
+                        "away_score": 1,
+                        "type": "regular_period",
+                        "number": 2
+                    }
+                ]
             }
         },
         {
