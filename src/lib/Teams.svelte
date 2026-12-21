@@ -15,6 +15,19 @@
 
   onMount(() => {
     document.querySelectorAll('div.team').forEach(parent => setTeamExpanded(parent, true));
+
+    // Re-measure when the table's size changes (e.g. web fonts finishing loading,
+    // which Firefox can do after the initial measurement) so rows aren't clipped.
+    const observer = new ResizeObserver(entries => {
+      entries.forEach(({ target }) => {
+        const cont = target.closest('.table-cont');
+        if (cont && cont.style.maxHeight !== '0px') {
+          cont.style.maxHeight = cont.scrollHeight + 'px';
+        }
+      });
+    });
+    document.querySelectorAll('div.team table').forEach(t => observer.observe(t));
+    return () => observer.disconnect();
   });
 
   const handleTeamClick = (e) => {
