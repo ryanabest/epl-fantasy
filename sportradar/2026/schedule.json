@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T21:43:59+00:00",
+    "generated_at": "2026-12-30T22:19:12+00:00",
     "schedules": [
         {
             "sport_event": {
@@ -22824,10 +22824,11 @@
                 }
             },
             "sport_event_status": {
-                "status": "live",
-                "match_status": "2nd_half",
+                "status": "ended",
+                "match_status": "ended",
                 "home_score": 2,
-                "away_score": 2,
+                "away_score": 5,
+                "winner_id": "sr:competitor:44",
                 "period_scores": [
                     {
                         "home_score": 2,
@@ -22837,14 +22838,11 @@
                     },
                     {
                         "home_score": 0,
-                        "away_score": 1,
+                        "away_score": 4,
                         "type": "regular_period",
                         "number": 2
                     }
-                ],
-                "clock": {
-                    "played": "63:16"
-                }
+                ]
             }
         },
         {
@@ -22953,10 +22951,11 @@
                 }
             },
             "sport_event_status": {
-                "status": "live",
-                "match_status": "2nd_half",
+                "status": "closed",
+                "match_status": "ended",
                 "home_score": 0,
-                "away_score": 2,
+                "away_score": 4,
+                "winner_id": "sr:competitor:38",
                 "period_scores": [
                     {
                         "home_score": 0,
@@ -22966,14 +22965,11 @@
                     },
                     {
                         "home_score": 0,
-                        "away_score": 1,
+                        "away_score": 3,
                         "type": "regular_period",
                         "number": 2
                     }
-                ],
-                "clock": {
-                    "played": "71:32"
-                }
+                ]
             }
         },
         {
